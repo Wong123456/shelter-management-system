@@ -1,0 +1,19 @@
+.profile-container {
+  height: calc(100vh - 65px);
+}
+
+.profile-picture-container {
+  height: 150px;
+  width: 150px;
+}
+
+.edit-button {
+  top: 0;
+  right: 0;
+}
+
+/* .img {
+  margin: 15px;
+  height: 200px;
+  width: 200px;
+} */

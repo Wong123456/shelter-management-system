@@ -1,0 +1,11 @@
+.row-selected {
+  background-color: #e3f2fd !important; /* Light blue */
+}
+
+.row-fed-today {
+  background-color: #e8f5e8 !important; /* Light green */
+}
+
+.row-not-fed {
+  background-color: #ffebee !important; /* Light red */
+}
